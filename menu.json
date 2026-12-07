@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T23:04:03.348Z",
+ "fetched": "2026-12-07T15:01:30.449Z",
  "restaurants": [
   {
    "id": "sour",
@@ -117,26 +117,26 @@
    "url": "https://www.trollhattan.fh.se/sv/restaurang/dagens-lunch",
    "fb": null,
    "note": null,
-   "week": 49,
+   "week": 50,
    "days": [
     [
      {
       "label": "",
-      "text": "Tagliatelle med sauté på tofu smaksatt med ädelost."
+      "text": "Tagliatelle med halloumigryta och grönpeppar. Serveras med Grana Padano."
      },
      {
       "label": "",
-      "text": "Pannbiff med stekt lök, skysås och potatispuré"
+      "text": "Biff Lindström på kalvfärs med skysås, gröna ärtor, klyftpotatis och rårörda lingon."
      },
      {
       "label": "",
-      "text": "Chiligratinerad kycklingfilé med syrlig sås örter och ugnskokt salladslök samt jasminris."
+      "text": "Tagliatelle med biffsauté och grönpeppar. Serveras med Grana Padano."
      }
     ],
     [
      {
       "label": "",
-      "text": "Vegopannbiff med glaserad lök, lingon och skysås."
+      "text": "Morotsbiffar med färskostbakad rödbeta och husets potatispuré."
      },
      {
       "label": "",
@@ -144,45 +144,49 @@
      },
      {
       "label": "",
-      "text": "Husets laxpudding med skirat smör, gröna ärtor och pepparrot."
+      "text": "Dagens fångst, lättrimmad, tomatiserad vitvinssky, grillad zucchini och dillpotatis."
      }
     ],
     [
      {
       "label": "",
-      "text": "Restaurangen är stängd."
+      "text": "Vegokålpudding med gräddsås, rårörda lingon och persiljeslungad potatis."
+     },
+     {
+      "label": "",
+      "text": "Husets sirapsbakade kålpudding med gräddsås, rårörda lingon och persiljeslungad potatis."
+     },
+     {
+      "label": "",
+      "text": "Dagens fångst stekt meuniére, remouladsås, citron och kokt potatis."
      }
     ],
     [
      {
       "label": "",
-      "text": "Linsbiff med rotfruktspuré, rostad paprikasås och dillpotatis."
+      "text": "Spenatsoppa med ägghalva, pannkakor sylt och grädde."
      },
      {
       "label": "",
-      "text": "Gulaschsoppa med pannkaksbuffé, sylt och vispad grädde."
+      "text": "Husets ärtsoppa eller Mios örtdoftande köttfärssoppa med pannkaksbuffé, sylt och vispad grädde."
      },
      {
       "label": "",
-      "text": "Bakad fiskfilé med babyspenat, tomat, lök och fetaostkräm samt kokt potatis."
+      "text": "Mangoglaserad laxfilé med grillad citronkräm och bräserad champinjon och pilaffris."
      }
     ],
     [
      {
       "label": "",
-      "text": "Vegobiff med persiljesmör samt Potatisgratäng."
+      "text": "Stekt oumph med rödvinssås, potatisgratäng och haricots verts."
      },
      {
       "label": "",
-      "text": "Pepparstekt fläskfilé med rödvinssås, husets krämiga potatisgratäng och haricots verts."
+      "text": "BBQ marinerad kycklinfilé med husets bearnaisesås, klyftpotatis och haricots verts."
      },
      {
       "label": "",
-      "text": "Fusilli med heta räkor, serveras med chili, paprika, purjolök och Grana Padano."
-     },
-     {
-      "label": "",
-      "text": "Vaniljglass med husets chokladsås."
+      "text": "Husets schnitzel med skysås, ärtor och stekt potatis."
      }
     ]
    ],
@@ -201,24 +205,24 @@
    "url": "https://www.odenbistro.com/menyer",
    "fb": null,
    "note": null,
-   "week": 49,
+   "week": 50,
    "days": [
     [
      {
       "label": "Kött",
-      "text": "Ugnsgrillad fläskkarré med kantarellsås, serveras med potatismos och vinbärsgele."
+      "text": "Ugnsgrillad lammkött med timjansås, serveras med potatismos."
      },
      {
       "label": "Fisk",
-      "text": "Stekt fiskfilé med brynt smör, serveras med kokt potatis."
+      "text": "Panerad sejfilé med remouladsås, serveras med kokt potatis."
      },
      {
       "label": "Pasta",
-      "text": "Pasta med kyckling i gräddsås, toppas med parmesanost."
+      "text": "Pasta med räkor i hummersås, toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Tempuragrönsaker med kall sås, serveras med pommes frites."
+      "text": "Curry tofu med kokt ris."
      },
      {
       "label": "Vegan",
@@ -232,15 +236,15 @@
      },
      {
       "label": "Fisk",
-      "text": "Havets wallenbergare med dragonsås, serveras med potatismos."
+      "text": "Pocherad fiskfilé med äggsås, serveras med potatismos."
      },
      {
       "label": "Pasta",
-      "text": "Pasta med nötkött i pepparsås, toppas med parmesanost."
+      "text": "Pasta med nötkött i champinjonsås, toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Tempuragrönsaker med kall sås, serveras med pommes frites."
+      "text": "Curry tofu med kokt ris."
      },
      {
       "label": "Vegan",
@@ -250,19 +254,19 @@
     [
      {
       "label": "Kött",
-      "text": "Ugnsgrillad kycklinglårfilé med rödvinssås, serveras med potatismos."
+      "text": "Panerad kycklingfilé med tzatziki och tomatsås, serveras med pommes frites."
      },
      {
       "label": "Fisk",
-      "text": "Pocherad fiskfilé med sandefjordsås, serveras med kokt potatis."
+      "text": "Havets wallenbergare med senapssås, serveras med potatismos ."
      },
      {
       "label": "Pasta",
-      "text": "Pasta med fläsk i champinjonsås, toppas med parmesanost."
+      "text": "Pasta carbonara, toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Tempuragrönsaker med kall sås, serveras med pommes frites."
+      "text": "Curry tofu med kokt ris."
      },
      {
       "label": "Vegan",
@@ -272,19 +276,19 @@
     [
      {
       "label": "Kött",
-      "text": "Hemlagad pannbiff med brunsås, serveras potatismos och rårörda lingon."
+      "text": "Helstekt entrecoté med svartpeppar sås, serveras med rostad potatis."
      },
      {
       "label": "Fisk",
-      "text": "Fisklasagne."
+      "text": "Strömming med pressgurka och rårörda lingon, serveras med potatismos."
      },
      {
       "label": "Pasta",
-      "text": "Pasta med räkor i ostsås, toppas med parmesanost."
+      "text": "Pasta med kyckling i paprika sås, toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Tempuragrönsaker med kall sås, serveras med pommes frites."
+      "text": "Curry tofu med kokt ris."
      },
      {
       "label": "Vegan",
@@ -294,11 +298,11 @@
     [
      {
       "label": "Kött",
-      "text": "Helstekt fläskfilé med grönpepparsås, serveras med rostad potatis."
+      "text": "Fläskschnitzel med bearnaisesås, serveras med friterad potatis slantar."
      },
      {
       "label": "Fisk",
-      "text": "Fisksoppa."
+      "text": "Ugnsbakad fiskfilé med dragonsås, serveras med kokt potatis."
      },
      {
       "label": "Pasta",
@@ -306,7 +310,7 @@
      },
      {
       "label": "Vegan",
-      "text": "Tempuragrönsaker med kall sås, serveras med pommes frites."
+      "text": "Curry tofu med kokt ris."
      },
      {
       "label": "Vegan",
