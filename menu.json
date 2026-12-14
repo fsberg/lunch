@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:55:36.064Z",
+ "fetched": "2026-12-14T20:40:39.328Z",
  "restaurants": [
   {
    "id": "sour",
@@ -9,7 +9,7 @@
    "fb": null,
    "note": null,
    "week": null,
-   "image": "https://www.sourcafe.se/wp-content/uploads/2026/12/IMG_5394.jpeg",
+   "image": "https://www.sourcafe.se/wp-content/uploads/2026/12/IMG_5464.jpg",
    "days": null,
    "info": [
     "Today's Sour 125 kr och veckans oklassiska husman 135 kr, 11–15",
@@ -23,86 +23,13 @@
    "url": "https://restaurangvastan.se/",
    "fb": null,
    "note": "Dagens gröna och dagens pasta läggs ut på Västans Facebook/Instagram varje morgon.",
-   "week": 48,
+   "week": null,
    "days": [
-    [
-     {
-      "label": "",
-      "text": "Sweet chili-gratinerad laxfilé serveras med kokt"
-     },
-     {
-      "label": "",
-      "text": "potatis"
-     },
-     {
-      "label": "",
-      "text": "Paprikafrästa falukorvsstrimlor ackompanjeras av"
-     },
-     {
-      "label": "",
-      "text": "stuvade makaroner"
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Stekt fläsk med klassiska bruna bönor alt."
-     },
-     {
-      "label": "",
-      "text": "löksås, kokt potatis & lingonsylt"
-     },
-     {
-      "label": "",
-      "text": "Kycklingsatay serveras med jordnötssås & ångkokt"
-     },
-     {
-      "label": "",
-      "text": "ris"
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Panerad, stekt laxfilé med räkröra & kokt potatis"
-     },
-     {
-      "label": "",
-      "text": "Köttbullar med potatismos avnjuts tillsammans med"
-     },
-     {
-      "label": "",
-      "text": "gräddsås"
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Kycklingwok serveras med kokos- & sweet chilisås"
-     },
-     {
-      "label": "",
-      "text": "Kalops med kokt potatis & rödbetor"
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Piccata milanese serveras med mustig tomatsås &"
-     },
-     {
-      "label": "",
-      "text": "ångkokt ris"
-     },
-     {
-      "label": "",
-      "text": "Philadelphia-gratinerad långafilé ackompanjeras av"
-     },
-     {
-      "label": "",
-      "text": "kokt potatis"
-     }
-    ]
+    [],
+    [],
+    [],
+    [],
+    []
    ],
    "info": [
     "ÖPPET FÖR ALLA",
@@ -213,24 +140,24 @@
    "url": "https://www.odenbistro.com/menyer",
    "fb": null,
    "note": null,
-   "week": 50,
+   "week": 51,
    "days": [
     [
      {
       "label": "Kött",
-      "text": "Ugnsgrillad lammkött med timjansås, serveras med potatismos."
+      "text": "Hemlagade kåldolmar med brunsås och rårörda lingon, serveras med potatismos."
      },
      {
       "label": "Fisk",
-      "text": "Panerad sejfilé med remouladsås, serveras med kokt potatis."
+      "text": "Panerad fiskfilé med remouladsås, serveras med kokt potatis."
      },
      {
       "label": "Pasta",
-      "text": "Pasta med räkor i hummersås, toppas med parmesanost."
+      "text": "Pasta med nötkött i ostsås, toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Curry tofu med kokt ris."
+      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
      },
      {
       "label": "Vegan",
@@ -240,19 +167,19 @@
     [
      {
       "label": "Kött",
-      "text": "Stekt fläsk med raggmunkar, alt. kokt potatis och löksås, alt. bruna bönor."
+      "text": "Långkokt fläsknoisette med grönpepparsås, serveras med rostad potatis."
      },
      {
       "label": "Fisk",
-      "text": "Pocherad fiskfilé med äggsås, serveras med potatismos."
+      "text": "Havets wallenbergare med spenatsås, serveras med potatismos."
      },
      {
       "label": "Pasta",
-      "text": "Pasta med nötkött i champinjonsås, toppas med parmesanost."
+      "text": "Pasta med kyckling i champinjonsås, toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Curry tofu med kokt ris."
+      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
      },
      {
       "label": "Vegan",
@@ -262,19 +189,19 @@
     [
      {
       "label": "Kött",
-      "text": "Panerad kycklingfilé med tzatziki och tomatsås, serveras med pommes frites."
+      "text": "Ugnsgrillad kycklingfilé med rödvinssås, serveras med potatismos"
      },
      {
       "label": "Fisk",
-      "text": "Havets wallenbergare med senapssås, serveras med potatismos ."
+      "text": "Pocherad fiskfilé med räkor och persiljesås, serveras med kokt potatis."
      },
      {
       "label": "Pasta",
-      "text": "Pasta carbonara, toppas med parmesanost."
+      "text": "Lasagne Ale forte."
      },
      {
       "label": "Vegan",
-      "text": "Curry tofu med kokt ris."
+      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
      },
      {
       "label": "Vegan",
@@ -284,7 +211,7 @@
     [
      {
       "label": "Kött",
-      "text": "Helstekt entrecoté med svartpeppar sås, serveras med rostad potatis."
+      "text": "Hemlagad pannbiff med kantarellsås och rårörda lingon, serveras med kokt potatis."
      },
      {
       "label": "Fisk",
@@ -292,11 +219,11 @@
      },
      {
       "label": "Pasta",
-      "text": "Pasta med kyckling i paprika sås, toppas med parmesanost."
+      "text": "Pasta carbonara (bacon och champinjoner), toppas med parmesanost."
      },
      {
       "label": "Vegan",
-      "text": "Curry tofu med kokt ris."
+      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
      },
      {
       "label": "Vegan",
@@ -306,11 +233,11 @@
     [
      {
       "label": "Kött",
-      "text": "Fläskschnitzel med bearnaisesås, serveras med friterad potatis slantar."
+      "text": "Ryggbiff med bearnaisesås, serveras med pommes frites."
      },
      {
       "label": "Fisk",
-      "text": "Ugnsbakad fiskfilé med dragonsås, serveras med kokt potatis."
+      "text": "Fiskgratäng."
      },
      {
       "label": "Pasta",
@@ -318,7 +245,7 @@
      },
      {
       "label": "Vegan",
-      "text": "Curry tofu med kokt ris."
+      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
      },
      {
       "label": "Vegan",
