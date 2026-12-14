@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T15:01:30.449Z",
+ "fetched": "2026-12-14T06:55:36.064Z",
  "restaurants": [
   {
    "id": "sour",
@@ -117,26 +117,26 @@
    "url": "https://www.trollhattan.fh.se/sv/restaurang/dagens-lunch",
    "fb": null,
    "note": null,
-   "week": 50,
+   "week": 51,
    "days": [
     [
      {
       "label": "",
-      "text": "Tagliatelle med halloumigryta och grönpeppar. Serveras med Grana Padano."
+      "text": "Vegochorizo med purjolökstuvade potatis serveras med gratinerad rödbeta."
      },
      {
       "label": "",
-      "text": "Biff Lindström på kalvfärs med skysås, gröna ärtor, klyftpotatis och rårörda lingon."
+      "text": "Husets krämiga lasagne med västerbottenbechamel."
      },
      {
       "label": "",
-      "text": "Tagliatelle med biffsauté och grönpeppar. Serveras med Grana Padano."
+      "text": "Stekt kycklingbröstfilé med sås på citron, vitlök och färska örter serveras med pilaffris."
      }
     ],
     [
      {
       "label": "",
-      "text": "Morotsbiffar med färskostbakad rödbeta och husets potatispuré."
+      "text": "Krämig blomkålsgryta med kikärtor och ris."
      },
      {
       "label": "",
@@ -144,49 +144,57 @@
      },
      {
       "label": "",
-      "text": "Dagens fångst, lättrimmad, tomatiserad vitvinssky, grillad zucchini och dillpotatis."
+      "text": "Ugnsbakad laxfilé serveras med basilika och dillsky samt pilaffris."
      }
     ],
     [
      {
       "label": "",
-      "text": "Vegokålpudding med gräddsås, rårörda lingon och persiljeslungad potatis."
+      "text": "Vego Bourguignon. i mustig rödvinssås, champinjoner och syltlök. Serveras med krämig potatispuré."
      },
      {
       "label": "",
-      "text": "Husets sirapsbakade kålpudding med gräddsås, rårörda lingon och persiljeslungad potatis."
+      "text": "Biff Bourguignon i mustig rödvinssås, champinjoner och syltlök. Serveras med krämig potatispuré."
      },
      {
       "label": "",
-      "text": "Dagens fångst stekt meuniére, remouladsås, citron och kokt potatis."
+      "text": "Kalvfärsbiff med pepparsås, syltad sparris och ugnstekt potatis."
      }
     ],
     [
      {
       "label": "",
-      "text": "Spenatsoppa med ägghalva, pannkakor sylt och grädde."
+      "text": "Potatis och purjolökssoppa med pannkaksbuffé, sylt och vispad grädde."
      },
      {
       "label": "",
-      "text": "Husets ärtsoppa eller Mios örtdoftande köttfärssoppa med pannkaksbuffé, sylt och vispad grädde."
+      "text": "Husets ärtsoppa eller Gulaschsoppa med pannkaksbuffé, sylt och vispad grädde."
      },
      {
       "label": "",
-      "text": "Mangoglaserad laxfilé med grillad citronkräm och bräserad champinjon och pilaffris."
+      "text": "Dagens fångst lättrimad och pocherad med rödbetskross, skirad smör och riven pepparrot samt kokt potatis."
      }
     ],
     [
      {
       "label": "",
-      "text": "Stekt oumph med rödvinssås, potatisgratäng och haricots verts."
+      "text": "Husets vegobiff med glaserade rödlök, dressing och klyftpotatis."
      },
      {
       "label": "",
-      "text": "BBQ marinerad kycklinfilé med husets bearnaisesås, klyftpotatis och haricots verts."
+      "text": "Fläsknoisette med dijonsenapsås, grillad tomat och klyftpotatis."
      },
      {
       "label": "",
-      "text": "Husets schnitzel med skysås, ärtor och stekt potatis."
+      "text": "Dagens fångst stekt meuniere med Dansk remouladsås, syrad gurka och kokt potatis."
+     },
+     {
+      "label": "",
+      "text": "Vaniljglass med Veronikas kolasås."
+     },
+     {
+      "label": "",
+      "text": "God Jul & Gott Nytt År!"
      }
     ]
    ],
