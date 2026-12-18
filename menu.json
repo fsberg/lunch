@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T20:40:39.328Z",
+ "fetched": "2026-12-18T10:27:34.190Z",
  "restaurants": [
   {
    "id": "sour",
@@ -142,116 +142,11 @@
    "note": null,
    "week": 51,
    "days": [
-    [
-     {
-      "label": "Kött",
-      "text": "Hemlagade kåldolmar med brunsås och rårörda lingon, serveras med potatismos."
-     },
-     {
-      "label": "Fisk",
-      "text": "Panerad fiskfilé med remouladsås, serveras med kokt potatis."
-     },
-     {
-      "label": "Pasta",
-      "text": "Pasta med nötkött i ostsås, toppas med parmesanost."
-     },
-     {
-      "label": "Vegan",
-      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
-     },
-     {
-      "label": "Vegan",
-      "text": "Caesarsallad med pankopanerad halloumi ost toppas med parmesanost och spröda krutonger."
-     }
-    ],
-    [
-     {
-      "label": "Kött",
-      "text": "Långkokt fläsknoisette med grönpepparsås, serveras med rostad potatis."
-     },
-     {
-      "label": "Fisk",
-      "text": "Havets wallenbergare med spenatsås, serveras med potatismos."
-     },
-     {
-      "label": "Pasta",
-      "text": "Pasta med kyckling i champinjonsås, toppas med parmesanost."
-     },
-     {
-      "label": "Vegan",
-      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
-     },
-     {
-      "label": "Vegan",
-      "text": "Caesarsallad med pankopanerad halloumi ost toppas med parmesanost och spröda krutonger."
-     }
-    ],
-    [
-     {
-      "label": "Kött",
-      "text": "Ugnsgrillad kycklingfilé med rödvinssås, serveras med potatismos"
-     },
-     {
-      "label": "Fisk",
-      "text": "Pocherad fiskfilé med räkor och persiljesås, serveras med kokt potatis."
-     },
-     {
-      "label": "Pasta",
-      "text": "Lasagne Ale forte."
-     },
-     {
-      "label": "Vegan",
-      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
-     },
-     {
-      "label": "Vegan",
-      "text": "Caesarsallad med pankopanerad halloumi ost toppas med parmesanost och spröda krutonger."
-     }
-    ],
-    [
-     {
-      "label": "Kött",
-      "text": "Hemlagad pannbiff med kantarellsås och rårörda lingon, serveras med kokt potatis."
-     },
-     {
-      "label": "Fisk",
-      "text": "Strömming med pressgurka och rårörda lingon, serveras med potatismos."
-     },
-     {
-      "label": "Pasta",
-      "text": "Pasta carbonara (bacon och champinjoner), toppas med parmesanost."
-     },
-     {
-      "label": "Vegan",
-      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
-     },
-     {
-      "label": "Vegan",
-      "text": "Caesarsallad med pankopanerad halloumi ost toppas med parmesanost och spröda krutonger."
-     }
-    ],
-    [
-     {
-      "label": "Kött",
-      "text": "Ryggbiff med bearnaisesås, serveras med pommes frites."
-     },
-     {
-      "label": "Fisk",
-      "text": "Fiskgratäng."
-     },
-     {
-      "label": "Pasta",
-      "text": "Lyxpasta, toppas med parmesanost."
-     },
-     {
-      "label": "Vegan",
-      "text": "Vegansk schnitzel med kall sås, serveras med pommes frites."
-     },
-     {
-      "label": "Vegan",
-      "text": "Caesarsallad med pankopanerad halloumi ost toppas med parmesanost och spröda krutonger."
-     }
-    ]
+    [],
+    [],
+    [],
+    [],
+    []
    ],
    "info": [
     "Vardagar 11–14.30. Kött och fisk 139 kr, pasta 135 kr, vegan 129 kr, pensionär 130 kr",
