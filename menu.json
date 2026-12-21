@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T10:27:34.190Z",
+ "fetched": "2026-12-21T11:41:14.114Z",
  "restaurants": [
   {
    "id": "sour",
@@ -23,18 +23,33 @@
    "url": "https://restaurangvastan.se/",
    "fb": null,
    "note": "Dagens gröna och dagens pasta läggs ut på Västans Facebook/Instagram varje morgon.",
-   "week": null,
+   "week": 52,
    "days": [
-    [],
+    [
+     {
+      "label": "",
+      "text": "Nötkebab med rostad potatis & kebabsås"
+     },
+     {
+      "label": "",
+      "text": "Gratinerad sejfilé på bädd av rostad paprika"
+     },
+     {
+      "label": "",
+      "text": "serveras med kokt potatis"
+     }
+    ],
     [],
     [],
     [],
     []
    ],
    "info": [
-    "ÖPPET FÖR ALLA",
     "Studentlunch 90 kr | Dagens lunch 99 kr",
-    "Mån-fre 11:00-13:30"
+    "Mån-fre 11:00-13:30",
+    "Salladsbuffé, bröd, vatten & kaffe ingår",
+    "Fredag: dessert ingår i lunchpriset",
+    "Varje dag även Grönt alternativ & Dagens pasta"
    ]
   },
   {
@@ -44,94 +59,15 @@
    "url": "https://www.trollhattan.fh.se/sv/restaurang/dagens-lunch",
    "fb": null,
    "note": null,
-   "week": 51,
+   "week": 52,
    "days": [
-    [
-     {
-      "label": "",
-      "text": "Vegochorizo med purjolökstuvade potatis serveras med gratinerad rödbeta."
-     },
-     {
-      "label": "",
-      "text": "Husets krämiga lasagne med västerbottenbechamel."
-     },
-     {
-      "label": "",
-      "text": "Stekt kycklingbröstfilé med sås på citron, vitlök och färska örter serveras med pilaffris."
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Krämig blomkålsgryta med kikärtor och ris."
-     },
-     {
-      "label": "",
-      "text": "Knaperstekt fläsk med raggmunk, bruna bönor, löksås och rårörda lingon."
-     },
-     {
-      "label": "",
-      "text": "Ugnsbakad laxfilé serveras med basilika och dillsky samt pilaffris."
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Vego Bourguignon. i mustig rödvinssås, champinjoner och syltlök. Serveras med krämig potatispuré."
-     },
-     {
-      "label": "",
-      "text": "Biff Bourguignon i mustig rödvinssås, champinjoner och syltlök. Serveras med krämig potatispuré."
-     },
-     {
-      "label": "",
-      "text": "Kalvfärsbiff med pepparsås, syltad sparris och ugnstekt potatis."
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Potatis och purjolökssoppa med pannkaksbuffé, sylt och vispad grädde."
-     },
-     {
-      "label": "",
-      "text": "Husets ärtsoppa eller Gulaschsoppa med pannkaksbuffé, sylt och vispad grädde."
-     },
-     {
-      "label": "",
-      "text": "Dagens fångst lättrimad och pocherad med rödbetskross, skirad smör och riven pepparrot samt kokt potatis."
-     }
-    ],
-    [
-     {
-      "label": "",
-      "text": "Husets vegobiff med glaserade rödlök, dressing och klyftpotatis."
-     },
-     {
-      "label": "",
-      "text": "Fläsknoisette med dijonsenapsås, grillad tomat och klyftpotatis."
-     },
-     {
-      "label": "",
-      "text": "Dagens fångst stekt meuniere med Dansk remouladsås, syrad gurka och kokt potatis."
-     },
-     {
-      "label": "",
-      "text": "Vaniljglass med Veronikas kolasås."
-     },
-     {
-      "label": "",
-      "text": "God Jul & Gott Nytt År!"
-     }
-    ]
+    [],
+    [],
+    [],
+    [],
+    []
    ],
-   "info": [
-    "Dagens lunch 135 kr 11:30 - 14:00",
-    "Seniorlunch 65+ 123 kr 12:45 - 14:00",
-    "Veckans sallad 99 kr.",
-    "I lunchen ingår sallad, måltidsdryck, smör & bröd, kaffe & kaka.",
-    "Veckans sallad: Klassisk räksallad eller grekisk sallad med fetaost."
-   ]
+   "info": []
   },
   {
    "id": "oden",
@@ -151,7 +87,8 @@
    "info": [
     "Vardagar 11–14.30. Kött och fisk 139 kr, pasta 135 kr, vegan 129 kr, pensionär 130 kr",
     "Salladsbuffé, bröd, kaffe, kaka och måltidsdryck ingår"
-   ]
+   ],
+   "oldCopy": true
   },
   {
    "id": "maeprai",
