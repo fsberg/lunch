@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T11:41:14.114Z",
+ "fetched": "2026-12-22T11:20:25.871Z",
  "restaurants": [
   {
    "id": "sour",
@@ -8,8 +8,8 @@
    "url": "https://www.sourcafe.se/",
    "fb": null,
    "note": null,
-   "week": null,
-   "image": "https://www.sourcafe.se/wp-content/uploads/2026/12/IMG_5464.jpg",
+   "week": 52,
+   "image": "https://www.sourcafe.se/wp-content/uploads/2026/12/Skarmavbild-2026-12-22-kl.-11.34.28.png",
    "days": null,
    "info": [
     "Today's Sour 125 kr och veckans oklassiska husman 135 kr, 11–15",
@@ -39,17 +39,52 @@
       "text": "serveras med kokt potatis"
      }
     ],
+    [
+     {
+      "label": "",
+      "text": "Västans Julbuffé"
+     },
+     {
+      "label": "",
+      "text": "Vi har stängt för året & öppnar igen den 4/1"
+     },
+     {
+      "label": "",
+      "text": "Urban, Amelie & Johan med personal önska alla"
+     },
+     {
+      "label": "",
+      "text": "gäster en härlig julledighet. Vi ser fram emot att"
+     },
+     {
+      "label": "",
+      "text": "träffa er igen i januari"
+     }
+    ],
     [],
-    [],
-    [],
-    []
+    [
+     {
+      "label": "",
+      "text": "Julafton"
+     },
+     {
+      "label": "",
+      "text": "stängt"
+     }
+    ],
+    [
+     {
+      "label": "",
+      "text": "Juldagen"
+     },
+     {
+      "label": "",
+      "text": "Stängt"
+     }
+    ]
    ],
    "info": [
-    "Studentlunch 90 kr | Dagens lunch 99 kr",
-    "Mån-fre 11:00-13:30",
-    "Salladsbuffé, bröd, vatten & kaffe ingår",
-    "Fredag: dessert ingår i lunchpriset",
-    "Varje dag även Grönt alternativ & Dagens pasta"
+    "Studentlunch 90 kr | Dagens lunch 99 kr. Mån-fre 11:00-13:30. Salladsbuffé, bröd, vatten & kaffe ingår. Fredag: dessert ingår i lunchpriset. Varje dag även Grönt alternativ & Dagens pasta."
    ]
   },
   {
