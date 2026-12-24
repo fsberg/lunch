@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T11:20:25.871Z",
+ "fetched": "2026-12-24T11:20:53.194Z",
  "restaurants": [
   {
    "id": "sour",
@@ -28,63 +28,52 @@
     [
      {
       "label": "",
-      "text": "Nötkebab med rostad potatis & kebabsås"
+      "text": "Pestobakad laxfilé med kokt potatis"
      },
      {
       "label": "",
-      "text": "Gratinerad sejfilé på bädd av rostad paprika"
-     },
-     {
-      "label": "",
-      "text": "serveras med kokt potatis"
+      "text": "Kycklinggryta med ångkokt ris"
      }
     ],
     [
      {
       "label": "",
-      "text": "Västans Julbuffé"
+      "text": "Stekt rimmat sidfläsk & raggmunk, eller Löksås med kokt potatis"
      },
      {
       "label": "",
-      "text": "Vi har stängt för året & öppnar igen den 4/1"
-     },
-     {
-      "label": "",
-      "text": "Urban, Amelie & Johan med personal önska alla"
-     },
-     {
-      "label": "",
-      "text": "gäster en härlig julledighet. Vi ser fram emot att"
-     },
-     {
-      "label": "",
-      "text": "träffa er igen i januari"
-     }
-    ],
-    [],
-    [
-     {
-      "label": "",
-      "text": "Julafton"
-     },
-     {
-      "label": "",
-      "text": "stängt"
+      "text": "Köttbullar med gräddsås, kokt potatis & lingon"
      }
     ],
     [
      {
       "label": "",
-      "text": "Juldagen"
+      "text": "Trettondagen - vi har stängt men öppnar snart igen"
+     }
+    ],
+    [
+     {
+      "label": "",
+      "text": "Isterband med dillstuvad potatis"
      },
      {
       "label": "",
-      "text": "Stängt"
+      "text": "Ost & skinkpaj"
+     }
+    ],
+    [
+     {
+      "label": "",
+      "text": "Helstekt fläskfilé med rödvinssky & smashed potatis med ost"
+     },
+     {
+      "label": "",
+      "text": "Halstrad laxfilé med citron- & dillsås, serveras med kokt potatis"
      }
     ]
    ],
    "info": [
-    "Studentlunch 90 kr | Dagens lunch 99 kr. Mån-fre 11:00-13:30. Salladsbuffé, bröd, vatten & kaffe ingår. Fredag: dessert ingår i lunchpriset. Varje dag även Grönt alternativ & Dagens pasta."
+    "Studentlunch 90 kr | Dagens lunch 99 kr. Mån-fre 11:00-13:30. Buffé, bröd"
    ]
   },
   {
